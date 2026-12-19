@@ -104,7 +104,7 @@ function LoginPage() {
     <main className="login-shell">
       <section className="login-card">
         <BrandMark />
-        <p className="eyebrow">CTSS DIGITAL · OWNER ACCESS</p>
+        <p className="eyebrow">CHINNI · OWNER ACCESS</p>
         <h1>Welcome back.</h1>
         <p className="login-copy">Sign in to manage service requests and keep every job moving.</p>
         {clientId ? (
@@ -190,9 +190,9 @@ function DashboardPage() {
   return (
     <main className="app-shell">
       <header className="topbar">
-        <Link to="/" className="brand-link" aria-label="CTSS Digital dashboard">
+        <Link to="/" className="brand-link" aria-label="Chinni Lawn & Sprinkler Services dashboard">
           <BrandMark compact />
-          <span className="brand-name">CTSS <b>DIGITAL</b></span>
+          <span className="brand-name"><span>Chinni</span><b>Lawn &amp; Sprinkler Services</b></span>
         </Link>
         <div className="account-actions">
           <span className="account-email">{user?.email}</span>
@@ -297,7 +297,7 @@ function DashboardPage() {
           {!loading && (
             <div className="list-footer">
               <span>Showing {visibleRequests.length} of {requests[activeTab].length} requests</span>
-              <span>Sorted newest first <span className="footer-dot">·</span> CTSS Digital</span>
+              <span>Sorted newest first <span className="footer-dot">·</span> Chinni Lawn &amp; Sprinkler Services</span>
             </div>
           )}
         </div>

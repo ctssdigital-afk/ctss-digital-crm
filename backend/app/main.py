@@ -38,7 +38,7 @@ from app.schemas import (
 logger = logging.getLogger(__name__)
 settings = get_settings()
 
-app = FastAPI(title="CTSS Digital CRM", version="1.0.0")
+app = FastAPI(title="Chinni Lawn & Sprinkler Services", version="1.0.0")
 app.add_middleware(
     CORSMiddleware,
     allow_origins=settings.cors_origin_list,

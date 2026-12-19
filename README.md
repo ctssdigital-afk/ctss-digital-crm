@@ -1,4 +1,4 @@
-# CTSS Digital CRM
+# Chinni Lawn & Sprinkler Services
 
 A small lawn care business website and CRM. The React site collects service requests; the FastAPI backend stores customers and requests in PostgreSQL and can email request confirmations through SMTP.
 
@@ -120,6 +120,6 @@ Deploy both apps and the API over **HTTPS only**. Set `SESSION_COOKIE_SECURE=tru
 
 - `POST`, `GET`, `PUT`, `DELETE /api/customers` and `/api/customers/{customer_id}`
 - `POST`, `GET`, `PUT`, `DELETE /api/requests` and `/api/requests/{request_id}`
-- `POST /api/contact` — atomically creates the customer and initial “New” request, then queues the confirmation email as a background task
+- `POST /api/contact` — atomically creates the customer and initial “requested” request, then queues the confirmation email as a background task
 
 Customer and request IDs use PostgreSQL sequences beginning at `10000` and capped at `99999`. Contact requests store a snapshot of the submitted customer details alongside the service request.

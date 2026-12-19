@@ -40,9 +40,9 @@ function Header() {
   return (
     <header className="site-header">
       <div className="nav-shell">
-        <Link className="brand" to="/" onClick={closeMenu} aria-label="CTSS Digital home">
+        <Link className="brand" to="/" onClick={closeMenu} aria-label="Chinni Lawn & Sprinkler Services home">
           <span className="brand-mark"><Sprout size={22} strokeWidth={1.8} /></span>
-          <span>CTSS <b>Digital</b></span>
+          <span className="brand-copy"><strong>Chinni</strong><small>Lawn &amp; Sprinkler Services</small></span>
         </Link>
         <button
           className="menu-toggle"
@@ -71,10 +71,10 @@ function Footer() {
     <footer className="site-footer">
       <Link className="brand footer-brand" to="/">
         <span className="brand-mark"><Sprout size={21} /></span>
-        <span>CTSS <b>Digital</b></span>
+        <span className="brand-copy"><strong>Chinni</strong><small>Lawn &amp; Sprinkler Services</small></span>
       </Link>
       <span>Good things grow here.</span>
-      <span>© {new Date().getFullYear()} CTSS Digital</span>
+      <span>© {new Date().getFullYear()} Chinni Lawn &amp; Sprinkler Services</span>
     </footer>
   );
 }
@@ -145,7 +145,7 @@ function About() {
           <p className="eyebrow"><span /> A little about us</p>
           <h1>Rooted in care.<br /><em>Made for home.</em></h1>
           <p className="page-lede">
-            At CTSS Digital, we believe a well-cared-for yard can make everyday life
+            At Chinni Lawn &amp; Sprinkler Services, we believe a well-cared-for yard can make everyday life
             a little brighter. We bring dependable service and a personal touch to
             the outdoor spaces our neighbors enjoy.
           </p>

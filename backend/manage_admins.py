@@ -16,7 +16,9 @@ def normalized_email(value: str) -> str:
 
 
 def main() -> int:
-    parser = argparse.ArgumentParser(description="Manage the CTSS Digital admin email allowlist")
+    parser = argparse.ArgumentParser(
+        description="Manage the Chinni Lawn & Sprinkler Services admin email allowlist"
+    )
     commands = parser.add_subparsers(dest="command", required=True)
 
     add_command = commands.add_parser("add", help="Allow an email to sign in")

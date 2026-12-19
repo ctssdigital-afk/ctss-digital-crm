@@ -28,7 +28,7 @@ def send_confirmation_email(recipient: str, customer_name: str) -> None:
         f"<p>Hello {name},</p>"
         "<p>Your request for service has been received. "
         "A representative will reach out to you during business hours.</p>"
-        "<p>Thank you,<br>CTSS Digital</p>"
+        "<p>Thank you,<br>Chinni Lawn &amp; Sprinkler Services</p>"
         "</body></html>",
         subtype="html",
     )
