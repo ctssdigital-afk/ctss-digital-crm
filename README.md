@@ -2,6 +2,8 @@
 
 A small lawn care business website and CRM. The React site collects service requests; the FastAPI backend stores customers and requests in PostgreSQL and can email request confirmations through SMTP.
 
+See the [prompts used to build and run the app](prompts/).
+
 ## Project layout
 
 - `backend/` — FastAPI, SQLAlchemy, Alembic migrations, and pytest API tests
@@ -9,9 +11,9 @@ A small lawn care business website and CRM. The React site collects service requ
 
 ## Requirements
 
-- Python 3.10+
-- Node.js 18+ and npm
-- PostgreSQL 14+
+- PostgreSQL 14+ installed and running, with permission to create the `ctss_digital` database
+- Python 3.10+ for the FastAPI backend; backend packages are installed from `backend/requirements.txt`
+- Node.js 18+ and npm for the React/Vite frontend
 
 ## Configuration
 
