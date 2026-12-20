@@ -104,7 +104,7 @@ function LoginPage() {
     <main className="login-shell">
       <section className="login-card">
         <BrandMark />
-        <p className="eyebrow">CHINNI · OWNER ACCESS</p>
+        <p className="eyebrow">CHINNI LAWN &amp; SPRINKLER SERVICES · OWNER ACCESS</p>
         <h1>Welcome back.</h1>
         <p className="login-copy">Sign in to manage service requests and keep every job moving.</p>
         {clientId ? (
