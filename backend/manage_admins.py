@@ -24,6 +24,9 @@ def main() -> int:
     add_command = commands.add_parser("add", help="Allow an email to sign in")
     add_command.add_argument("email", type=normalized_email)
 
+    seed_command = commands.add_parser("seed", help="Add an email only if it is not already listed")
+    seed_command.add_argument("email", type=normalized_email)
+
     commands.add_parser("list", help="List allowed admin emails")
 
     deactivate_command = commands.add_parser("deactivate", help="Disable an admin email")
@@ -39,6 +42,13 @@ def main() -> int:
                 admin.is_active = True
             db.commit()
             print("Admin email enabled.")
+            return 0
+
+        if args.command == "seed":
+            # Runs on every start, so it must not re-enable a deactivated admin.
+            if db.get(AdminUser, args.email) is None:
+                db.add(AdminUser(email=args.email, is_active=True))
+                db.commit()
             return 0
 
         if args.command == "list":
