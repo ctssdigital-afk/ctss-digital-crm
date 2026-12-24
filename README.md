@@ -118,6 +118,18 @@ Open `http://localhost:5174`. Existing `CORS_ORIGINS` should include both `http:
 
 Deploy both apps and the API over **HTTPS only**. Set `SESSION_COOKIE_SECURE=true`, use a strong private `SESSION_JWT_SECRET`, and add the production admin frontend origin to `CORS_ORIGINS`. Add the production frontend URL to the Google OAuth client's authorized JavaScript origins in Google Cloud Console. Before opening sign-in to general users, publish the OAuth consent screen instead of leaving it in Testing mode, and review Google's verification requirements for your app.
 
+### Railway
+
+Three services deploy from this repository, each with its own root directory and Dockerfile, plus a Postgres database.
+
+| Service | Root directory | Variables |
+| --- | --- | --- |
+| API (private) | `backend` | `DATABASE_URL`, `PORT=8000`, `SESSION_JWT_SECRET`, `SESSION_COOKIE_SECURE=true`, `CORS_ORIGINS` (the admin site's URL), `ADMIN_EMAIL`, `GOOGLE_CLIENT_ID`, `SMTP_*` |
+| Website | `frontend` | `API_UPSTREAM` (API private host and port) |
+| Admin | `admin-frontend` | `API_UPSTREAM` |
+
+Both sites forward API calls over the private network, so the admin session cookie stays on the admin site's own domain. The API runs migrations on every start.
+
 ## API overview
 
 - `POST`, `GET`, `PUT`, `DELETE /api/customers` and `/api/customers/{customer_id}`
