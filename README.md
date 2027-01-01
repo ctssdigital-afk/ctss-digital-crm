@@ -2,6 +2,9 @@
 
 A small lawn care business website and CRM. The React site collects service requests; the FastAPI backend stores customers and requests in PostgreSQL and can email request confirmations through SMTP.
 
+## The book
+This app is the prototype built in my book, "Before the First Developer: A Product Manager's Guide to Building with AI, from Idea to Roadmap." Get it on Amazon: https://www.amazon.com/dp/B0HY5165JM
+
 See the [prompts used to build and run the app](prompts/).
 
 ## Project layout
